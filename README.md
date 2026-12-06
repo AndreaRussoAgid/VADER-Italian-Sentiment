@@ -2,7 +2,6 @@
 
 An Italian adaptation of [VADER](https://github.com/cjhutto/vaderSentiment) (Valence Aware Dictionary and sEntiment Reasoner), the lexicon- and rule-based sentiment analysis tool. It scores Italian text for polarity (positive / negative / neutral) and intensity, with no training data and no GPU required.
 
-> Status: [[FILL: e.g. "research prototype, not validated against a public Italian benchmark" or "validated on X, F1 = Y"]]
 
 ## What is different from the original VADER
 
