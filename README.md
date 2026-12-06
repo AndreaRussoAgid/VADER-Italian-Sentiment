@@ -503,7 +503,7 @@ Potential improvements include:
 
 ## Citation
 
-If you use this adaptation in academic research, publications or software projects, please acknowledge this repository and cite the original VADER publication:
+If you use this adaptation in academic research, publications or software projects, please acknowledge this repository and cite mine and the original VADER publication:
 
 > Hutto, C. J., & Gilbert, E. E. (2014). VADER: A Parsimonious Rule-based Model for Sentiment Analysis of Social Media Text. Proceedings of the Eighth International AAAI Conference on Weblogs and Social Media (ICWSM).
 
